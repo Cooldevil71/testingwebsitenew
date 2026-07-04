@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="a" cx="78%" cy="28%" r="70%"><stop stop-color="#7657FF" stop-opacity=".35"/><stop offset="1" stop-color="#07090F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#41D9FF"/><stop offset="1" stop-color="#7657FF"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#AAB3C5" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#07090F"/><rect width="1200" height="630" fill="url(#a)"/><rect width="1200" height="630" fill="url(#grid)"/>
+  <g transform="translate(84 78)"><rect width="52" height="52" rx="13" fill="#0D111A" stroke="#30394A"/><path d="M12 14h28L23 38h17" fill="none" stroke="#F5F7FB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="14" r="4" fill="#41D9FF"/></g>
+  <text x="155" y="116" fill="#F5F7FB" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700">Zenvora Labs</text>
+  <text x="84" y="270" fill="#F5F7FB" font-family="Inter,Arial,sans-serif" font-size="72" font-weight="700">AI Agents That</text>
+  <text x="84" y="352" fill="url(#b)" font-family="Inter,Arial,sans-serif" font-size="72" font-weight="700">Do Real Work.</text>
+  <text x="84" y="430" fill="#AAB3C5" font-family="Inter,Arial,sans-serif" font-size="28">AI Agents  •  Automation  •  Custom Software</text>
+  <g transform="translate(820 135)"><rect width="290" height="360" rx="28" fill="#0D111A" stroke="#273044"/><g fill="#111725" stroke="#30394A"><rect x="30" y="38" width="230" height="62" rx="13"/><rect x="30" y="121" width="230" height="62" rx="13"/><rect x="30" y="204" width="230" height="62" rx="13"/><rect x="30" y="287" width="230" height="42" rx="13"/></g><g fill="#41D9FF"><circle cx="52" cy="69" r="5"/><circle cx="52" cy="152" r="5"/><circle cx="52" cy="235" r="5"/></g><path d="M52 100v21M52 183v21M52 266v21" stroke="#7657FF" stroke-width="3" stroke-dasharray="4 7"/></g>
+</svg>
